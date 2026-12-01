@@ -1,5 +1,0 @@
-ultralytics
-pyrealsense2
-opencv-python
-numpy
-pyyaml
